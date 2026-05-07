@@ -1,0 +1,99 @@
+<script lang="ts" setup>
+import { computed } from 'vue';
+import { Mail, Download } from 'lucide-vue-next';
+import GitHubIcon from '../Icons/GitHubIcon.vue';
+import { personal } from '@/data/personal';
+import { Button } from '@/components/ui/button';
+import { useI18n } from 'vue-i18n';
+
+const { t, locale } = useI18n();
+const lang = computed(() => (locale.value === 'pt' ? 'pt' : 'en'));
+</script>
+
+<template>
+  <section
+    id="about"
+    class="flex min-h-screen items-center justify-center px-6 pt-20"
+  >
+    <div class="mx-auto max-w-3xl text-center">
+      <p
+        v-motion
+        :initial="{ opacity: 0, y: 16 }"
+        :enter="{
+          opacity: 1,
+          y: 0,
+          transition: { duration: 400, delay: 100 },
+        }"
+        class="mb-3 font-mono text-sm text-cyan-400"
+      >
+        {{ personal.title[lang] }}
+      </p>
+      <h1
+        v-motion
+        :initial="{ opacity: 0, y: 16 }"
+        :enter="{
+          opacity: 1,
+          y: 0,
+          transition: { duration: 400, delay: 100 },
+        }"
+        class="mb-4 text-5xl font-bold tracking-tight text-zinc-50 sm:text-6xl"
+      >
+        {{ personal.name }}
+      </h1>
+      <p
+        v-motion
+        :initial="{ opacity: 0, y: 16 }"
+        :enter="{
+          opacity: 1,
+          y: 0,
+          transition: { duration: 400, delay: 100 },
+        }"
+        class="mx-auto mb-10 max-w-xl text-lg text-zinc-400"
+      >
+        {{ personal.tagline[lang] }}
+      </p>
+
+      <div
+        v-motion
+        :initial="{ opacity: 0, y: 16 }"
+        :enter="{
+          opacity: 1,
+          y: 0,
+          transition: { duration: 400, delay: 100 },
+        }"
+        class="flex flex-wrap items-center justify-center gap-4"
+      >
+        <Button
+          as-child
+          class="bg-cyan-500 font-medium text-zinc-950 hover:bg-cyan-400"
+        >
+          <a href="#contact">
+            <Mail :size="16" class="mr-2" />
+            {{ t('hero.cta_contact') }}
+          </a>
+        </Button>
+        <Button
+          as-child
+          variant="outline"
+          class="border-zinc-700 bg-transparent text-zinc-300 hover:border-zinc-500 hover:text-zinc-50"
+        >
+          <a :href="personal.github" target="_blank" rel="noopener noreferrer">
+            <GitHubIcon :size="16" class="mr-2" />
+            {{ t('hero.cta_github') }}
+          </a>
+        </Button>
+
+        <Button
+          as-child
+          variant="outline"
+          class="border-zinc-700 bg-transparent text-zinc-300 hover:border-zinc-500 hover:text-zinc-50"
+        >
+          <a href="/cv/Curriculo_Caio_Balieiro.pdf" download>
+            <Download :size="16" class="mr-2" />
+            {{ t('hero.cta_cv') }}
+          </a>
+        </Button>
+      </div>
+    </div>
+  </section>
+</template>
