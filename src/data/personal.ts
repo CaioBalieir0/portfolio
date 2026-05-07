@@ -1,6 +1,6 @@
 import { GraduationCap, MapPin, Languages } from 'lucide-vue-next';
-import LinuxIcon from '@/assets/icons/linux.svg';
 import type { Component } from 'vue';
+import LinuxIcon from '@/components/Icons/LinuxIcon.vue';
 
 export interface Curiosity {
   icon: Component | string;

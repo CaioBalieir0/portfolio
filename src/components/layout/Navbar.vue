@@ -32,7 +32,10 @@ function toggleLang() {
         caio.dev
       </a>
       <ul class="hidden items-center gap-6 md:flex">
-        <li v-for="{ key, href } in NAV_LINKS" :key="key">
+        <li
+          v-for="{ key, href } in NAV_LINKS"
+          :key="key"
+        >
           <a
             :href="href"
             class="text-sm text-zinc-400 transition-colors hover:text-zinc-50"
