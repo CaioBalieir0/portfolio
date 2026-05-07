@@ -2,6 +2,7 @@
 import Navbar from './components/layout/Navbar.vue';
 import Footer from './components/layout/Footer.vue';
 import Hero from './components/sections/Hero.vue';
+import About from './components/sections/About.vue';
 </script>
 
 <template>
@@ -9,6 +10,7 @@ import Hero from './components/sections/Hero.vue';
     <Navbar />
     <main>
       <Hero />
+      <About />
     </main>
     <Footer />
   </div>
