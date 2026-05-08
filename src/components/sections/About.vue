@@ -2,6 +2,7 @@
 import { useI18n } from 'vue-i18n';
 import { personal } from '@/data/personal';
 import AnimatedSection from '../AnimatedSection.vue';
+import DotfilesCard from '../DotfilesCard.vue';
 import { computed } from 'vue';
 
 const { t, locale } = useI18n();
@@ -43,6 +44,10 @@ const lang = computed(() => (locale.value === 'pt' ? 'pt' : 'en'));
           </ul>
         </AnimatedSection>
       </div>
+
+      <AnimatedSection :delay="0.3" class="mt-10">
+        <DotfilesCard />
+      </AnimatedSection>
     </div>
   </section>
 </template>

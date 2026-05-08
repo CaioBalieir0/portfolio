@@ -32,6 +32,10 @@
   "certificates": {
     "title": "Education & Certificates"
   },
+  "dotfiles": {
+    "title": "My Arch Linux configs",
+    "description": "Public dotfiles — see how my environment is set up or use it as a base for yours."
+  },
   "contact": {
     "title": "Contact",
     "name": "Name",

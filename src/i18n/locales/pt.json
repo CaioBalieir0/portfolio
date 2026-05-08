@@ -32,6 +32,10 @@
   "certificates": {
     "title": "Formação & Certificados"
   },
+  "dotfiles": {
+    "title": "Minhas configs do Arch Linux",
+    "description": "Dotfiles públicos — veja como meu ambiente está configurado ou use como base para o seu."
+  },
   "contact": {
     "title": "Contato",
     "name": "Nome",
