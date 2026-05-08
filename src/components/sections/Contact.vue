@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { ref } from 'vue';
+import { computed, ref } from 'vue';
 import emailjs from 'emailjs-com';
 import { Mail, Download, Send } from 'lucide-vue-next';
 import GitHubIcon from '../Icons/GitHubIcon.vue';
@@ -8,13 +8,14 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
-import { Toaster } from '@/components/ui/sonner';
 import { toast } from 'vue-sonner';
 import AnimatedSection from '../AnimatedSection.vue';
 import { personal } from '@/data/personal';
 import { useI18n } from 'vue-i18n';
+import { getResumePath } from '@/lib/resume';
 
-const { t } = useI18n();
+const { t, locale } = useI18n();
+const resumePath = computed(() => getResumePath(locale.value));
 
 const sending = ref(false);
 
@@ -158,7 +159,7 @@ async function handleSubmit(e: Event) {
             size="sm"
             class="border-zinc-700 bg-transparent text-zinc-400 hover:text-zinc-50"
           >
-            <a href="/cv/Curriculo_Caio_Balieiro.pdf" download>
+            <a :href="resumePath" download>
               <Download :size="14" class="mr-2" />
               {{ t('contact.download_cv') }}
             </a>

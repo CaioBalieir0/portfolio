@@ -6,11 +6,11 @@ export interface SkillCategory {
 export const skillCategories: SkillCategory[] = [
   {
     name: { pt: 'Backend', en: 'Backend' },
-    skills: ['TypeScript', 'Node.js', 'Fastify', 'Express', 'Bun', 'Elysia', 'NestJS', 'REST APIs', 'Clean Architecture', 'JWT', 'Zod', 'Redis', 'BullMQ', 'RabbitMQ'],
+    skills: ['TypeScript', 'Node.js', 'Fastify', 'Express', 'Bun', 'Elysia', 'NestJS', 'Java', 'Spring Boot', 'REST APIs', 'Clean Architecture', 'JWT', 'Zod', 'Redis', 'BullMQ', 'RabbitMQ'],
   },
   {
     name: { pt: 'Frontend', en: 'Frontend' },
-    skills: ['React', 'Vite', 'TanStack Query', 'TanStack Router', 'TailwindCSS', 'ShadCN/ui', 'Chakra UI', 'Redux', 'PWA', 'Dexie.js'],
+    skills: ['React', 'Vue', 'Vite', 'TanStack Query', 'TanStack Router', 'TailwindCSS', 'ShadCN/ui', 'Chakra UI', 'Redux', 'PWA', 'Dexie.js'],
   },
   {
     name: { pt: 'ORM & Banco de Dados', en: 'ORM & Databases' },

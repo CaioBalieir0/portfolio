@@ -38,7 +38,7 @@ const cards = computed(() =>
 
 <template>
   <section id="projects" class="px-6 py-24">
-    <div class="mx-auto max-w-5xl">
+    <div class="mx-auto max-w-7xl">
       <AnimatedSection>
         <h2 class="mb-12 text-3xl font-bold text-zinc-50">
           {{ t('projects.title') }}
@@ -53,7 +53,7 @@ const cards = computed(() =>
         {{ t('projects.error') }}
       </p>
 
-      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         <AnimatedSection
           v-for="{ meta, repo, index, description, repoUrl } in cards"
           :key="meta.slug"

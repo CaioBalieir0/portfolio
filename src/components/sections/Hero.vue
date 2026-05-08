@@ -5,9 +5,11 @@ import GitHubIcon from '../Icons/GitHubIcon.vue';
 import { personal } from '@/data/personal';
 import { Button } from '@/components/ui/button';
 import { useI18n } from 'vue-i18n';
+import { getResumePath } from '@/lib/resume';
 
 const { t, locale } = useI18n();
 const lang = computed(() => (locale.value === 'pt' ? 'pt' : 'en'));
+const resumePath = computed(() => getResumePath(locale.value));
 </script>
 
 <template>
@@ -90,7 +92,7 @@ const lang = computed(() => (locale.value === 'pt' ? 'pt' : 'en'));
           variant="outline"
           class="border-zinc-700 bg-transparent text-zinc-300 hover:border-zinc-500 hover:text-zinc-50"
         >
-          <a href="/cv/Curriculo_Caio_Balieiro.pdf" download>
+          <a :href="resumePath" download>
             <Download :size="16" class="mr-2" />
             {{ t('hero.cta_cv') }}
           </a>
