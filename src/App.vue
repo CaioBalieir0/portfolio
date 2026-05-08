@@ -4,6 +4,7 @@ import Footer from './components/layout/Footer.vue';
 import Hero from './components/sections/Hero.vue';
 import About from './components/sections/About.vue';
 import Experience from './components/sections/Experience.vue';
+import Projects from './components/sections/Projects.vue';
 </script>
 
 <template>
@@ -13,6 +14,7 @@ import Experience from './components/sections/Experience.vue';
       <Hero />
       <About />
       <Experience />
+      <Projects />
     </main>
     <Footer />
   </div>
