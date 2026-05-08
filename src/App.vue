@@ -8,6 +8,7 @@ import Projects from './components/sections/Projects.vue';
 import Skills from './components/sections/Skills.vue';
 import Certificates from './components/sections/Certificates.vue';
 import Contact from './components/sections/Contact.vue';
+import { Toaster } from 'vue-sonner';
 </script>
 
 <template>
@@ -24,4 +25,7 @@ import Contact from './components/sections/Contact.vue';
     </main>
     <Footer />
   </div>
+  <Teleport to="body">
+    <Toaster :rich-colors="true" position="top-right" />
+  </Teleport>
 </template>

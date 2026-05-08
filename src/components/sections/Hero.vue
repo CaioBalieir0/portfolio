@@ -34,7 +34,7 @@ const lang = computed(() => (locale.value === 'pt' ? 'pt' : 'en'));
         :enter="{
           opacity: 1,
           y: 0,
-          transition: { duration: 400, delay: 100 },
+          transition: { duration: 400, delay: 200 },
         }"
         class="mb-4 text-5xl font-bold tracking-tight text-zinc-50 sm:text-6xl"
       >
@@ -46,7 +46,7 @@ const lang = computed(() => (locale.value === 'pt' ? 'pt' : 'en'));
         :enter="{
           opacity: 1,
           y: 0,
-          transition: { duration: 400, delay: 100 },
+          transition: { duration: 400, delay: 300 },
         }"
         class="mx-auto mb-10 max-w-xl text-lg text-zinc-400"
       >
@@ -59,7 +59,7 @@ const lang = computed(() => (locale.value === 'pt' ? 'pt' : 'en'));
         :enter="{
           opacity: 1,
           y: 0,
-          transition: { duration: 400, delay: 100 },
+          transition: { duration: 400, delay: 400 },
         }"
         class="flex flex-wrap items-center justify-center gap-4"
       >

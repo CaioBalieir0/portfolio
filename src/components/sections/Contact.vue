@@ -165,8 +165,6 @@ async function handleSubmit(e: Event) {
           </Button>
         </div>
       </AnimatedSection>
-
-      <Toaster rich-colors position="bottom-right" />
     </div>
   </section>
 </template>

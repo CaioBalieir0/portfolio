@@ -14,7 +14,7 @@ const props = withDefaults(defineProps<Props>(), {
   <div
     v-motion
     :initial="{ opacity: 0, y: 24 }"
-    :enter="{
+    :visibleOnce="{
       opacity: 1,
       y: 0,
       transition: {
