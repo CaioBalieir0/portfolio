@@ -13,9 +13,11 @@ const lang = computed(() => (locale.value === 'pt' ? 'pt' : 'en'));
 <template>
   <section
     id="about"
-    class="flex min-h-screen items-center justify-center px-6 pt-20"
+    class="relative flex min-h-screen items-center justify-center overflow-hidden px-6 pt-20"
   >
-    <div class="mx-auto max-w-3xl text-center">
+    <div class="absolute inset-0 [background-image:linear-gradient(rgba(63,63,70,0.4)_1px,transparent_1px),linear-gradient(90deg,rgba(63,63,70,0.4)_1px,transparent_1px)] [background-size:40px_40px]" />
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_50%,rgba(34,211,238,0.12),transparent)]" />
+    <div class="relative mx-auto max-w-3xl text-center">
       <p
         v-motion
         :initial="{ opacity: 0, y: 16 }"
