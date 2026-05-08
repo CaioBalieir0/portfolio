@@ -7,6 +7,7 @@ import Experience from './components/sections/Experience.vue';
 import Projects from './components/sections/Projects.vue';
 import Skills from './components/sections/Skills.vue';
 import Certificates from './components/sections/Certificates.vue';
+import Contact from './components/sections/Contact.vue';
 </script>
 
 <template>
@@ -19,6 +20,7 @@ import Certificates from './components/sections/Certificates.vue';
       <Projects />
       <Skills />
       <Certificates />
+      <Contact />
     </main>
     <Footer />
   </div>
